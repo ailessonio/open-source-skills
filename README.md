@@ -1,5 +1,7 @@
 # AILesson Open Source Skills
 
+[![AILesson Agent Skills catalog — browse and search practical open-source skills](assets/agent-skills.jpg)](https://ailesson.io/agent-skills)
+
 A collection of practical Agent Skills from open-source projects, with complete downloads, original author attribution, and usage guidance in English and Simplified Chinese.
 
 **[Browse Agent Skills](https://ailesson.io/agent-skills)** · **[中文浏览](https://ailesson.io/zh/agent-skills)** · **[Downloads](https://github.com/ailessonio/open-source-skills/releases)**
