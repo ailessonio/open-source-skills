@@ -22,6 +22,60 @@ Agent Skill은 AI 도우미가 특정 작업에 사용할 수 있는 지침과 �
 
 원본 Skill 파일은 기존 언어를 유지합니다. README와 AILesson 카탈로그 인터페이스는 현지화되며 호환성과 설정 조건은 Skill과 도구마다 다릅니다.
 
+## 사용 가능한 Skills (47)
+
+이 저장소에 현재 공개된 모든 Skill을 살펴보세요. Skill을 열어 파일을 확인하거나 릴리스 ZIP을 다운로드할 수 있습니다.
+
+| Skill | 분류 | 작성자 | 라이선스 | 다운로드 |
+| --- | --- | --- | --- | --- |
+| [`algorithmic-art`](skills/anthropics/algorithmic-art) | 디자인 | Anthropic | Apache-2.0 | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/anthropics-algorithmic-art.zip) |
+| [`frontend-design`](skills/anthropics/frontend-design) | 디자인 | Anthropic | Apache-2.0 | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05/anthropics-frontend-design.zip) |
+| [`internal-comms`](skills/anthropics/internal-comms) | 글쓰기 | Anthropic | Apache-2.0 | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05/anthropics-internal-comms.zip) |
+| [`mcp-builder`](skills/anthropics/mcp-builder) | 개발 | Anthropic | Apache-2.0 | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/anthropics-mcp-builder.zip) |
+| [`slack-gif-creator`](skills/anthropics/slack-gif-creator) | 디자인 | Anthropic | Apache-2.0 | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/anthropics-slack-gif-creator.zip) |
+| [`theme-factory`](skills/anthropics/theme-factory) | 디자인 | Anthropic | Apache-2.0 | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/anthropics-theme-factory.zip) |
+| [`webapp-testing`](skills/anthropics/webapp-testing) | 개발 | Anthropic | Apache-2.0 | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05/anthropics-webapp-testing.zip) |
+| [`competitor-profiling`](skills/coreyhaines31/competitor-profiling) | 연구 | Corey Haines | MIT | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05/coreyhaines31-competitor-profiling.zip) |
+| [`content-strategy`](skills/coreyhaines31/content-strategy) | 마케팅 | Corey Haines | MIT | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05/coreyhaines31-content-strategy.zip) |
+| [`copy-editing`](skills/coreyhaines31/copy-editing) | 글쓰기 | Corey Haines | MIT | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05/coreyhaines31-copy-editing.zip) |
+| [`copywriting`](skills/coreyhaines31/copywriting) | 글쓰기 | Corey Haines | MIT | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05/coreyhaines31-copywriting.zip) |
+| [`customer-research`](skills/coreyhaines31/customer-research) | 연구 | Corey Haines | MIT | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05/coreyhaines31-customer-research.zip) |
+| [`marketing-ideas`](skills/coreyhaines31/marketing-ideas) | 마케팅 | Corey Haines | MIT | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05/coreyhaines31-marketing-ideas.zip) |
+| [`pricing`](skills/coreyhaines31/pricing) | 마케팅 | Corey Haines | MIT | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05/coreyhaines31-pricing.zip) |
+| [`product-marketing`](skills/coreyhaines31/product-marketing) | 마케팅 | Corey Haines | MIT | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05/coreyhaines31-product-marketing.zip) |
+| [`seo-audit`](skills/coreyhaines31/seo-audit) | 마케팅 | Corey Haines | MIT | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05/coreyhaines31-seo-audit.zip) |
+| [`hf-cli`](skills/huggingface/hf-cli) | 데이터 | Hugging Face | Apache-2.0 | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/huggingface-hf-cli.zip) |
+| [`huggingface-datasets`](skills/huggingface/huggingface-datasets) | 데이터 | Hugging Face | Apache-2.0 | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05/huggingface-huggingface-datasets.zip) |
+| [`huggingface-gradio`](skills/huggingface/huggingface-gradio) | 데이터 | Hugging Face | Apache-2.0 | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05/huggingface-huggingface-gradio.zip) |
+| [`huggingface-local-models`](skills/huggingface/huggingface-local-models) | 데이터 | Hugging Face | Apache-2.0 | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/huggingface-huggingface-local-models.zip) |
+| [`huggingface-paper-publisher`](skills/huggingface/huggingface-paper-publisher) | 연구 | Hugging Face | Apache-2.0 | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/huggingface-huggingface-paper-publisher.zip) |
+| [`huggingface-papers`](skills/huggingface/huggingface-papers) | 연구 | Hugging Face | Apache-2.0 | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/huggingface-huggingface-papers.zip) |
+| [`huggingface-spaces`](skills/huggingface/huggingface-spaces) | 개발 | Hugging Face | Apache-2.0 | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/huggingface-huggingface-spaces.zip) |
+| [`huggingface-tool-builder`](skills/huggingface/huggingface-tool-builder) | 개발 | Hugging Face | Apache-2.0 | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/huggingface-huggingface-tool-builder.zip) |
+| [`transformers-js`](skills/huggingface/transformers-js) | 개발 | Hugging Face | Apache-2.0 | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/huggingface-transformers-js.zip) |
+| [`citation-management`](skills/k-dense-ai/citation-management) | 연구 | K-Dense | MIT | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/k-dense-ai-citation-management.zip) |
+| [`exploratory-data-analysis`](skills/k-dense-ai/exploratory-data-analysis) | 데이터 | K-Dense | MIT | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/k-dense-ai-exploratory-data-analysis.zip) |
+| [`geopandas`](skills/k-dense-ai/geopandas) | 데이터 | K-Dense | MIT | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/k-dense-ai-geopandas.zip) |
+| [`markitdown`](skills/k-dense-ai/markitdown) | 글쓰기 | K-Dense | MIT | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/k-dense-ai-markitdown.zip) |
+| [`scientific-brainstorming`](skills/k-dense-ai/scientific-brainstorming) | 연구 | K-Dense | MIT | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/k-dense-ai-scientific-brainstorming.zip) |
+| [`scientific-critical-thinking`](skills/k-dense-ai/scientific-critical-thinking) | 연구 | K-Dense | MIT | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/k-dense-ai-scientific-critical-thinking.zip) |
+| [`statistical-analysis`](skills/k-dense-ai/statistical-analysis) | 데이터 | K-Dense | MIT | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/k-dense-ai-statistical-analysis.zip) |
+| [`systematic-debugging`](skills/obra/systematic-debugging) | 개발 | Jesse Vincent | MIT | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05/obra-systematic-debugging.zip) |
+| [`gh-address-comments`](skills/openai/gh-address-comments) | 개발 | OpenAI | Apache-2.0 | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/openai-gh-address-comments.zip) |
+| [`gh-fix-ci`](skills/openai/gh-fix-ci) | 개발 | OpenAI | Apache-2.0 | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/openai-gh-fix-ci.zip) |
+| [`jupyter-notebook`](skills/openai/jupyter-notebook) | 데이터 | OpenAI | Apache-2.0 | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/openai-jupyter-notebook.zip) |
+| [`notion-knowledge-capture`](skills/openai/notion-knowledge-capture) | 글쓰기 | Notion Labs | MIT | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/openai-notion-knowledge-capture.zip) |
+| [`notion-meeting-intelligence`](skills/openai/notion-meeting-intelligence) | 글쓰기 | Notion Labs | MIT | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/openai-notion-meeting-intelligence.zip) |
+| [`notion-research-documentation`](skills/openai/notion-research-documentation) | 연구 | Notion Labs | MIT | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/openai-notion-research-documentation.zip) |
+| [`notion-spec-to-implementation`](skills/openai/notion-spec-to-implementation) | 개발 | Notion Labs | MIT | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/openai-notion-spec-to-implementation.zip) |
+| [`pdf`](skills/openai/pdf) | 글쓰기 | OpenAI | Apache-2.0 | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/openai-pdf.zip) |
+| [`playwright`](skills/openai/playwright) | 개발 | OpenAI | Apache-2.0 | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/openai-playwright.zip) |
+| [`screenshot`](skills/openai/screenshot) | 디자인 | OpenAI | Apache-2.0 | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/openai-screenshot.zip) |
+| [`security-best-practices`](skills/openai/security-best-practices) | 개발 | OpenAI | Apache-2.0 | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/openai-security-best-practices.zip) |
+| [`security-threat-model`](skills/openai/security-threat-model) | 개발 | OpenAI | Apache-2.0 | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/openai-security-threat-model.zip) |
+| [`speech`](skills/openai/speech) | 디자인 | OpenAI | Apache-2.0 | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/openai-speech.zip) |
+| [`transcribe`](skills/openai/transcribe) | 글쓰기 | OpenAI | Apache-2.0 | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/openai-transcribe.zip) |
+
 ## 기여하기
 
 유용한 오픈 소스 Skill이나 번역 수정은 [Issues](https://github.com/ailessonio/open-source-skills/issues)에서 제안하세요. 제3자 파일을 제출하기 전에 [CONTRIBUTING.md](CONTRIBUTING.md)를 읽어 주세요.

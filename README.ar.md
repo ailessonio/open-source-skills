@@ -22,6 +22,60 @@
 
 تبقى ملفات Skill الأصلية بلغتها الأصلية. تُترجم واجهة README وفهرس AILesson؛ وتختلف متطلبات التوافق والإعداد حسب Skill والأداة.
 
+## Skills المتاحة (47)
+
+تصفح جميع Skills المنشورة حاليًا في هذا المستودع. افتح Skill لمراجعة ملفاتها أو نزّل ملف ZIP للإصدار.
+
+| Skill | الفئة | المؤلف | الترخيص | التنزيل |
+| --- | --- | --- | --- | --- |
+| [`algorithmic-art`](skills/anthropics/algorithmic-art) | التصميم | Anthropic | Apache-2.0 | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/anthropics-algorithmic-art.zip) |
+| [`frontend-design`](skills/anthropics/frontend-design) | التصميم | Anthropic | Apache-2.0 | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05/anthropics-frontend-design.zip) |
+| [`internal-comms`](skills/anthropics/internal-comms) | الكتابة | Anthropic | Apache-2.0 | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05/anthropics-internal-comms.zip) |
+| [`mcp-builder`](skills/anthropics/mcp-builder) | التطوير | Anthropic | Apache-2.0 | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/anthropics-mcp-builder.zip) |
+| [`slack-gif-creator`](skills/anthropics/slack-gif-creator) | التصميم | Anthropic | Apache-2.0 | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/anthropics-slack-gif-creator.zip) |
+| [`theme-factory`](skills/anthropics/theme-factory) | التصميم | Anthropic | Apache-2.0 | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/anthropics-theme-factory.zip) |
+| [`webapp-testing`](skills/anthropics/webapp-testing) | التطوير | Anthropic | Apache-2.0 | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05/anthropics-webapp-testing.zip) |
+| [`competitor-profiling`](skills/coreyhaines31/competitor-profiling) | البحث | Corey Haines | MIT | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05/coreyhaines31-competitor-profiling.zip) |
+| [`content-strategy`](skills/coreyhaines31/content-strategy) | التسويق | Corey Haines | MIT | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05/coreyhaines31-content-strategy.zip) |
+| [`copy-editing`](skills/coreyhaines31/copy-editing) | الكتابة | Corey Haines | MIT | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05/coreyhaines31-copy-editing.zip) |
+| [`copywriting`](skills/coreyhaines31/copywriting) | الكتابة | Corey Haines | MIT | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05/coreyhaines31-copywriting.zip) |
+| [`customer-research`](skills/coreyhaines31/customer-research) | البحث | Corey Haines | MIT | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05/coreyhaines31-customer-research.zip) |
+| [`marketing-ideas`](skills/coreyhaines31/marketing-ideas) | التسويق | Corey Haines | MIT | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05/coreyhaines31-marketing-ideas.zip) |
+| [`pricing`](skills/coreyhaines31/pricing) | التسويق | Corey Haines | MIT | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05/coreyhaines31-pricing.zip) |
+| [`product-marketing`](skills/coreyhaines31/product-marketing) | التسويق | Corey Haines | MIT | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05/coreyhaines31-product-marketing.zip) |
+| [`seo-audit`](skills/coreyhaines31/seo-audit) | التسويق | Corey Haines | MIT | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05/coreyhaines31-seo-audit.zip) |
+| [`hf-cli`](skills/huggingface/hf-cli) | البيانات | Hugging Face | Apache-2.0 | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/huggingface-hf-cli.zip) |
+| [`huggingface-datasets`](skills/huggingface/huggingface-datasets) | البيانات | Hugging Face | Apache-2.0 | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05/huggingface-huggingface-datasets.zip) |
+| [`huggingface-gradio`](skills/huggingface/huggingface-gradio) | البيانات | Hugging Face | Apache-2.0 | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05/huggingface-huggingface-gradio.zip) |
+| [`huggingface-local-models`](skills/huggingface/huggingface-local-models) | البيانات | Hugging Face | Apache-2.0 | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/huggingface-huggingface-local-models.zip) |
+| [`huggingface-paper-publisher`](skills/huggingface/huggingface-paper-publisher) | البحث | Hugging Face | Apache-2.0 | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/huggingface-huggingface-paper-publisher.zip) |
+| [`huggingface-papers`](skills/huggingface/huggingface-papers) | البحث | Hugging Face | Apache-2.0 | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/huggingface-huggingface-papers.zip) |
+| [`huggingface-spaces`](skills/huggingface/huggingface-spaces) | التطوير | Hugging Face | Apache-2.0 | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/huggingface-huggingface-spaces.zip) |
+| [`huggingface-tool-builder`](skills/huggingface/huggingface-tool-builder) | التطوير | Hugging Face | Apache-2.0 | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/huggingface-huggingface-tool-builder.zip) |
+| [`transformers-js`](skills/huggingface/transformers-js) | التطوير | Hugging Face | Apache-2.0 | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/huggingface-transformers-js.zip) |
+| [`citation-management`](skills/k-dense-ai/citation-management) | البحث | K-Dense | MIT | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/k-dense-ai-citation-management.zip) |
+| [`exploratory-data-analysis`](skills/k-dense-ai/exploratory-data-analysis) | البيانات | K-Dense | MIT | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/k-dense-ai-exploratory-data-analysis.zip) |
+| [`geopandas`](skills/k-dense-ai/geopandas) | البيانات | K-Dense | MIT | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/k-dense-ai-geopandas.zip) |
+| [`markitdown`](skills/k-dense-ai/markitdown) | الكتابة | K-Dense | MIT | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/k-dense-ai-markitdown.zip) |
+| [`scientific-brainstorming`](skills/k-dense-ai/scientific-brainstorming) | البحث | K-Dense | MIT | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/k-dense-ai-scientific-brainstorming.zip) |
+| [`scientific-critical-thinking`](skills/k-dense-ai/scientific-critical-thinking) | البحث | K-Dense | MIT | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/k-dense-ai-scientific-critical-thinking.zip) |
+| [`statistical-analysis`](skills/k-dense-ai/statistical-analysis) | البيانات | K-Dense | MIT | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/k-dense-ai-statistical-analysis.zip) |
+| [`systematic-debugging`](skills/obra/systematic-debugging) | التطوير | Jesse Vincent | MIT | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05/obra-systematic-debugging.zip) |
+| [`gh-address-comments`](skills/openai/gh-address-comments) | التطوير | OpenAI | Apache-2.0 | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/openai-gh-address-comments.zip) |
+| [`gh-fix-ci`](skills/openai/gh-fix-ci) | التطوير | OpenAI | Apache-2.0 | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/openai-gh-fix-ci.zip) |
+| [`jupyter-notebook`](skills/openai/jupyter-notebook) | البيانات | OpenAI | Apache-2.0 | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/openai-jupyter-notebook.zip) |
+| [`notion-knowledge-capture`](skills/openai/notion-knowledge-capture) | الكتابة | Notion Labs | MIT | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/openai-notion-knowledge-capture.zip) |
+| [`notion-meeting-intelligence`](skills/openai/notion-meeting-intelligence) | الكتابة | Notion Labs | MIT | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/openai-notion-meeting-intelligence.zip) |
+| [`notion-research-documentation`](skills/openai/notion-research-documentation) | البحث | Notion Labs | MIT | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/openai-notion-research-documentation.zip) |
+| [`notion-spec-to-implementation`](skills/openai/notion-spec-to-implementation) | التطوير | Notion Labs | MIT | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/openai-notion-spec-to-implementation.zip) |
+| [`pdf`](skills/openai/pdf) | الكتابة | OpenAI | Apache-2.0 | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/openai-pdf.zip) |
+| [`playwright`](skills/openai/playwright) | التطوير | OpenAI | Apache-2.0 | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/openai-playwright.zip) |
+| [`screenshot`](skills/openai/screenshot) | التصميم | OpenAI | Apache-2.0 | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/openai-screenshot.zip) |
+| [`security-best-practices`](skills/openai/security-best-practices) | التطوير | OpenAI | Apache-2.0 | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/openai-security-best-practices.zip) |
+| [`security-threat-model`](skills/openai/security-threat-model) | التطوير | OpenAI | Apache-2.0 | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/openai-security-threat-model.zip) |
+| [`speech`](skills/openai/speech) | التصميم | OpenAI | Apache-2.0 | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/openai-speech.zip) |
+| [`transcribe`](skills/openai/transcribe) | الكتابة | OpenAI | Apache-2.0 | [ZIP](https://github.com/ailessonio/open-source-skills/releases/download/catalog-2026-09-05-expansion/openai-transcribe.zip) |
+
 ## المساهمة
 
 اقترح Skill مفتوحة المصدر أو تصحيحًا للترجمة عبر [Issues](https://github.com/ailessonio/open-source-skills/issues). اقرأ [CONTRIBUTING.md](CONTRIBUTING.md) قبل إرسال ملفات أطراف أخرى.
